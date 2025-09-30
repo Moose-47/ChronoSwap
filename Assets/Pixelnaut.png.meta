@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: a73016959ae7d7d4e96c015c17191a5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3809484799558863718
+    second: Pixelnaut_0
+  - first:
+      213: -7235029037706943448
+    second: Pixelnaut_1
+  - first:
+      213: 5798670628675695172
+    second: Pixelnaut_2
+  - first:
+      213: 3904157814609649059
+    second: Pixelnaut_3
+  - first:
+      213: 3822025045553852112
+    second: Pixelnaut_4
+  - first:
+      213: -8256820413004960443
+    second: Pixelnaut_5
+  - first:
+      213: -4687659684384597381
+    second: Pixelnaut_6
+  - first:
+      213: -1234674070545147562
+    second: Pixelnaut_7
+  - first:
+      213: 8855297620799471656
+    second: Pixelnaut_8
+  - first:
+      213: -8830428895322496161
+    second: Pixelnaut_9
+  - first:
+      213: -641961447435971651
+    second: Pixelnaut_10
+  - first:
+      213: 5638021829829450720
+    second: Pixelnaut_11
+  - first:
+      213: 534246882019706172
+    second: Pixelnaut_12
+  - first:
+      213: 4551514845466203781
+    second: Pixelnaut_13
+  - first:
+      213: 6511145599307404014
+    second: Pixelnaut_14
+  - first:
+      213: 7241495863505539593
+    second: Pixelnaut_15
+  - first:
+      213: 6502193012199069064
+    second: Pixelnaut_16
+  - first:
+      213: -6317101094328869941
+    second: Pixelnaut_17
+  - first:
+      213: 9036284400167949899
+    second: Pixelnaut_18
+  - first:
+      213: -4988691962727262646
+    second: Pixelnaut_19
+  - first:
+      213: -8106416311409415918
+    second: Pixelnaut_20
+  - first:
+      213: -2363987247033596690
+    second: Pixelnaut_21
+  - first:
+      213: 4054466042448355542
+    second: Pixelnaut_22
+  - first:
+      213: 3088041593863525051
+    second: Pixelnaut_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixelnaut_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a943b0122cdf12bc0800000000000000
+      internalID: -3809484799558863718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82467db4c63089b90800000000000000
+      internalID: -7235029037706943448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442b4bfc634097050800000000000000
+      internalID: 5798670628675695172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad9fd6e8da5e2630800000000000000
+      internalID: 3904157814609649059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de22ea678f8a0530800000000000000
+      internalID: 3822025045553852112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d25a4b491e96d80800000000000000
+      internalID: -8256820413004960443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a16547a5612feb0800000000000000
+      internalID: -4687659684384597381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 110
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65955c3797e8ddee0800000000000000
+      internalID: -1234674070545147562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8204d1cc44654ea70800000000000000
+      internalID: 8855297620799471656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk2
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5325ff84b3047580800000000000000
+      internalID: -8830428895322496161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3551ef67b4717f0800000000000000
+      internalID: -641961447435971651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebd1e29bf64e3e40800000000000000
+      internalID: 5638021829829450720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk5
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35052965b60a6700800000000000000
+      internalID: 534246882019706172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk6
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5861ee113aa3a2f30800000000000000
+      internalID: 4551514845466203781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2d09fcc6c3c5a50800000000000000
+      internalID: 6511145599307404014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: _Walk8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 62
+        width: 17
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90255baee16fe7460800000000000000
+      internalID: 7241495863505539593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8851721381e6c3a50800000000000000
+      internalID: 6502193012199069064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_17
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbdb4e26062558a0800000000000000
+      internalID: -6317101094328869941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_18
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b461a6129c4576d70800000000000000
+      internalID: 9036284400167949899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_19
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a469bc3571b94cab0800000000000000
+      internalID: -4988691962727262646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_20
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219620d7059308f80800000000000000
+      internalID: -8106416311409415918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_21
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4420faf1e613fd0800000000000000
+      internalID: -2363987247033596690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_22
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0a406526b544830800000000000000
+      internalID: 4054466042448355542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixelnaut_23
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 14
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2dddde77deada20800000000000000
+      internalID: 3088041593863525051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7fc6f2bad57212b4ca2d10a10467838d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixelnaut_0: -3809484799558863718
+      Pixelnaut_1: -7235029037706943448
+      Pixelnaut_16: 6502193012199069064
+      Pixelnaut_17: -6317101094328869941
+      Pixelnaut_18: 9036284400167949899
+      Pixelnaut_19: -4988691962727262646
+      Pixelnaut_2: 5798670628675695172
+      Pixelnaut_20: -8106416311409415918
+      Pixelnaut_21: -2363987247033596690
+      Pixelnaut_22: 4054466042448355542
+      Pixelnaut_23: 3088041593863525051
+      Pixelnaut_3: 3904157814609649059
+      Pixelnaut_4: 3822025045553852112
+      Pixelnaut_5: -8256820413004960443
+      Pixelnaut_6: -4687659684384597381
+      Pixelnaut_7: -1234674070545147562
+      _Walk1: 8855297620799471656
+      _Walk2: -8830428895322496161
+      _Walk3: -641961447435971651
+      _Walk4: 5638021829829450720
+      _Walk5: 534246882019706172
+      _Walk6: 4551514845466203781
+      _Walk7: 6511145599307404014
+      _Walk8: 7241495863505539593
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
